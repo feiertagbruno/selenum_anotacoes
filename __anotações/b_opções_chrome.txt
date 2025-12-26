@@ -1,0 +1,17 @@
+--headless=new              # roda sem abrir janela (CI/servidor)
+--disable-gpu               # evita bugs gráficos
+--window-size=1920,1080     # layout consistente
+--no-sandbox                # somente Linux containers / somente Linux
+--disable-dev-shm-usage     # somente Linux evita crash por memória compartilhada
+
+--disable-extensions
+--disable-infobars
+--disable-notifications
+--disable-popup-blocking
+--disable-background-networking
+--disable-sync
+
+--disable-blink-features=AutomationControlled
+
+--start-maximized
+--remote-debugging-port=9222

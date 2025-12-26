@@ -1,0 +1,1 @@
+1. baixar o chromedriver.exe e colcoar ele em algum lugar no projeto
